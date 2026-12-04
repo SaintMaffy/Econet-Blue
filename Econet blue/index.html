@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a4da1">
+  <meta name="description" content="Econet Blue — a connected digital ecosystem demo built for Zimbabwe.">
+  <title>Econet Blue — One app for Zimbabwe</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./assets/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand"><div class="brand-mark" aria-hidden="true"><span>e</span></div><div><b>econet<span>blue</span></b><small>ONE APP. ENDLESS POSSIBILITIES.</small></div><button class="close-mobile" data-action="close-menu" aria-label="Close navigation">×</button></div>
+      <nav class="side-scroll" id="navigation"></nav>
+      <div class="sidebar-bottom"><div class="demo-pill">✓ &nbsp; DEMO ENVIRONMENT</div><div class="profile"><div class="avatar">KN</div><div class="profile-info"><b>Kudzi Nyambipo</b><span>Personal account</span></div><span aria-hidden="true">•••</span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="hamburger" data-action="open-menu" aria-label="Open navigation">☰</button><div class="top-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Search across Econet Blue / Tsvaga..." autocomplete="off" aria-label="Search Econet Blue"><kbd>⌘ K</kbd></div><div class="top-widgets"><button class="weather" data-nav="EcoEvents"><span>☀</span><span><b>26°</b><small>Harare · Sunny</small></span></button><button class="balance-chip" data-nav="EcoCash"><span class="wallet-mini">◆</span><span><small>EcoCash balance</small><b>$12.40 <i>USD</i></b></span><span>⌄</span></button><button class="notify" data-action="notify" aria-label="Notifications">♧<i></i></button></div></header>
+      <div class="search-pop" id="search-pop" hidden></div>
+      <div class="content" id="view" tabindex="-1"></div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
